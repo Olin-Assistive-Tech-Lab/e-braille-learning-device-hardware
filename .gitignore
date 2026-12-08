@@ -45,3 +45,11 @@ out/
 
 .history/
 */.history/
+
+# Windows/WSL download metadata
+*:Zone.Identifier
+*.Zone.Identifier
+
+# KiCad lock files
+*.lck
+
